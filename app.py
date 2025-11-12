@@ -9,7 +9,7 @@ from copy import deepcopy
 
 
 
-df = pd.read_csv(r"C:\Users\User\Downloads\share-of-individuals-using-the-internet.csv")
+df = pd.read_csv("share-of-individuals-using-the-internet.csv")
 
 #'Year' numeric
 df['Year'] = pd.to_numeric(df['Year'], errors='coerce')
